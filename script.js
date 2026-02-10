@@ -259,7 +259,7 @@ scrollToTopBtn.addEventListener('mouseenter', () => {
 
 scrollToTopBtn.addEventListener('mouseleave', () => {
     scrollToTopBtn.style.transform = 'translateY(0)';
-    scrollToTopBtn.style.boxSadow = '0 5px 15px rgba(0, 0, 0, 0.2)';
+    scrollToTopBtn.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.2)';
 });
 
 // Console message for developers
