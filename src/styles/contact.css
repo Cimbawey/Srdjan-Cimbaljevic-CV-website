@@ -1,0 +1,127 @@
+.contact-menu {
+  position: absolute;
+  top: 58%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: transparent;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: none;
+  width: 85%;
+  max-width: 20rem;
+  --purple: #a855f7;
+  --blue: #3b82f6;
+  --cyan: #06b6d4;
+  --radius-left: 2rem 0 0 2rem;
+  --radius-right: 0 2rem 2rem 0;
+}
+
+.contact-title {
+  text-align: center;
+  color: white;
+  margin: 0 0 2rem 0;
+  font-size: 2rem;
+  font-family: "Russo One", sans-serif;
+}
+
+.contact-info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0.5rem;
+  border-radius: var(--radius-left);
+}
+
+.contact-info-item:nth-child(1).hovered {
+  background: linear-gradient(90deg, var(--purple) 30%, var(--transparent));
+}
+
+.contact-info-item:nth-child(1).active {
+  background: linear-gradient(90deg, var(--purple), var(--transparent) 100%);
+}
+
+.contact-info-item:nth-child(2).hovered {
+  background: linear-gradient(90deg, var(--blue) 30%, var(--transparent));
+}
+
+.contact-info-item:nth-child(2).active {
+  background: linear-gradient(90deg, var(--blue), var(--transparent) 100%);
+}
+
+.contact-info-item:nth-child(3).hovered {
+  background: linear-gradient(90deg, var(--cyan) 30%, var(--transparent));
+}
+
+.contact-info-item:nth-child(4).hovered {
+  background: linear-gradient(90deg, #ff4444 30%, var(--transparent));
+}
+
+.contact-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  object-fit: contain;
+  flex-shrink: 0;
+  margin-top: 0.3rem;
+}
+
+.contact-details {
+  flex: 1;
+}
+
+.contact-details h3 {
+  margin: 0 0 0.3rem 0;
+  font-size: 1.1rem;
+  color: white;
+  font-family: "Russo One", sans-serif;
+}
+
+.contact-details p {
+  margin: 0;
+  font-size: 1rem;
+  color: #d0d0d0;
+  font-family: "Russo One", sans-serif;
+  white-space: nowrap;
+}
+
+.contact-details a {
+  margin: 0;
+  font-size: 1rem;
+  color: #d0d0d0;
+  text-decoration: none;
+  font-family: "Russo One", sans-serif;
+  transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+@media (max-width: 1100px) {
+  .contact-menu {
+    top: 50%;
+  }
+}
+@media (max-width: 700px) {
+  .contact-menu {
+    width: 70%;
+  }
+  form {
+    width: 100%;
+  }
+  input,
+  #message {
+    width: 92%;
+  }
+  .success-message p {
+    padding: 0 0.5rem;
+  }
+}
